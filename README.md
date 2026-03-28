@@ -201,5 +201,5 @@ chroma_db/            — ChromaDB persistent store (408 contracts, ~8k chunks)
 
 ## Author
 
-**Aadil Shaik** — Senior AI Engineer, Federal Bank
+**Shaik Abdulla** — Senior AI Engineer, Federal Bank
 i2e Consulting Hireathon 2026
