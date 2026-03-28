@@ -1,0 +1,31 @@
+# Environment
+.env
+
+# ChromaDB (large, rebuild with run_ingestion.py)
+chroma_db/
+
+# Cache (rebuild with pre_extract.py)
+cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Contracts folder — large dataset, not needed in repo
+# cuad_annotations.json is large but needed for evaluation
+Contracts/*.txt
+Contracts/Extracted/
+Contracts/Not Extracted/
+Contracts/Demo/
+
+# Temp files
+*.tmp
+test_graph.html
+
+# IDE
+.vscode/
+.idea/
